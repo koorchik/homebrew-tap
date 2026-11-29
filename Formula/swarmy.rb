@@ -16,14 +16,14 @@ class Swarmy < Formula
   # Prebuilt static binaries: one universal binary for macOS (Apple silicon and Intel), musl
   # builds for Linux.
   if OS.mac?
-    url "https://github.com/koorchik/swarmy/releases/download/v0.2.8/swarmy-0.2.8-universal-apple-darwin.tar.gz"
-    sha256 "bcce326b46cac28cfd06f8f1bffb7aeba65d141f188d3e3563d1357e15c30d9d"
+    url "https://github.com/koorchik/swarmy/releases/download/v0.2.9/swarmy-0.2.9-universal-apple-darwin.tar.gz"
+    sha256 "54351856d9698b5b08ace52f75e3b5d55657cb1f292da9ce06ad5810fab509cf"
   elsif Hardware::CPU.arm?
-    url "https://github.com/koorchik/swarmy/releases/download/v0.2.8/swarmy-0.2.8-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "374d4c7b533469e884d79709d7f36f481c88731265dd929fa1d8d4aa1b966d3c"
+    url "https://github.com/koorchik/swarmy/releases/download/v0.2.9/swarmy-0.2.9-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "0495421cf3afef6c6153b807fed49d869122dd38c7ed3ba8091672198022cb44"
   else
-    url "https://github.com/koorchik/swarmy/releases/download/v0.2.8/swarmy-0.2.8-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "b8360c5664596e712f7c6a6d27194731ede264801c39d52a0036e4b966cdd7fd"
+    url "https://github.com/koorchik/swarmy/releases/download/v0.2.9/swarmy-0.2.9-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "9ea9f8a65007d77f0b9f1ee75307f51206c65b7dd1bf42a9d5b85c1bf8b11a84"
   end
 
   def install
